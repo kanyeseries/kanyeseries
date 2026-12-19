@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Kanye Series</title>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#102a56"/>
+  <path d="M20 18v28m0-14 19-15M20 32l19 15" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="5.5"/>
+  <path d="M51 23c-3-5-13-6-16 0-5 9 15 8 13 18-1 8-12 10-19 4" fill="none" stroke="#60a5fa" stroke-linecap="round" stroke-width="5.5"/>
+</svg>

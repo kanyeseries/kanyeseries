@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 128" role="img" aria-labelledby="title">
+  <title id="title">Kanye Series</title>
+  <rect x="8" y="0" width="128" height="128" rx="30" fill="#102a56"/>
+  <path d="M43 38v52m0-26 35-27M43 64l35 27" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="9"/>
+  <path d="M103 46c-5-8-22-9-27 0-8 15 24 13 21 29-2 14-21 17-32 6" fill="none" stroke="#60a5fa" stroke-linecap="round" stroke-width="9"/>
+  <text x="160" y="62" fill="#102a56" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="800" letter-spacing="2">KANYE</text>
+  <text x="160" y="108" fill="#2563eb" font-family="Arial, Helvetica, sans-serif" font-size="38" font-weight="700" letter-spacing="8">SERIES</text>
+</svg>
